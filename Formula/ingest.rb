@@ -1,8 +1,8 @@
 class Ingest < Formula
   desc "CLI photo ingest from SD card / camera — EXIF-based folder organisation with Immich support"
   homepage "https://github.com/mstcgalis/ingest"
-  url "https://github.com/mstcgalis/ingest/archive/refs/tags/v1.0.4.tar.gz"
-  sha256 "80f3cea7f2e92cf247d8c742898db494ff4bdee6f2c218c76ec03450303c1f26"
+  url "https://github.com/mstcgalis/ingest/archive/refs/tags/v1.0.5.tar.gz"
+  sha256 "7157b8db094aa04e9bc58e211a5073c168dbf9a1f49839e8e73ce0703c114be2"
   license "MIT"
   head "https://github.com/mstcgalis/ingest.git", branch: "main"
 
