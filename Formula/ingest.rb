@@ -3,7 +3,7 @@ class Ingest < Formula
   homepage "https://github.com/mstcgalis/ingest"
   url "https://github.com/mstcgalis/ingest/archive/refs/tags/v1.0.5.tar.gz"
   sha256 "7157b8db094aa04e9bc58e211a5073c168dbf9a1f49839e8e73ce0703c114be2"
-  license "MIT"
+  license "AGPL-3.0-only"
   head "https://github.com/mstcgalis/ingest.git", branch: "main"
 
   depends_on "exiftool"
